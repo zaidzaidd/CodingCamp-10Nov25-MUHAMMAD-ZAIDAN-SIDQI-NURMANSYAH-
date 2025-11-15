@@ -1,0 +1,10 @@
+body {
+    justify-items: center;
+    align-content: center;
+    height: 100vh;
+}
+
+.fron-section {
+    display: flex;
+    gap: 8px;
+}    

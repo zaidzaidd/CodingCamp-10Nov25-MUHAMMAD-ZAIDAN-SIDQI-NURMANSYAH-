@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+   <!-- Tailwind CSS CDN-->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <!-- Header Section-->
+     <header>
+        <h1 class="text-2xl font-bold pb-5">Todo List Dan Apps</h1>
+     </header>
+
+    <!-- main contect goes here-->
+     <main>
+        <!-- Form Section-->
+         <section class="fron-section">
+            <form>
+                <!-- Todo Input-->
+                 <input type="text" class="border rounded p-2" id="todo-input" placeholder="Enter a new todo item">
+
+                 <!--Data Input -->
+                 <input type ="date" class="border rounded p-2" id="todo-date" placeholder="Enter due date">
+
+                 <!-- Add Button-->
+                  <button type="button" onclick="addTodo();" class="border rounded p-2 bg-green-500 text-white">Add Todo</button>
+            </form>
+         </section>
+ 
+         <!--Action Section -->
+         <section class="flex pt-2 justify-between">
+            <!--Clear All Button-->
+            <button class="border rounded p-2 bg-red-500 text-white">Clear All Todos</button>
+            <!--Filter Options-->
+            <button class="border rounded p-2 bg-blue-500 text-white">Filter Todos</button>
+         </section>
+
+         <!-- Todo List Section-->
+          <section class="pt-2">
+            <header>
+               <h1 class="text-2xl font-semibold">List of Todos</h1>
+            </header>
+            <ul claas="pt-2" id="todo-list">
+               <!-- Todo items will be dynamically added here-->
+                <li>No todos avabilable</li>
+            </ul>
+          </section>
+          
+
+     </main>
+
+    <!-- footer section-->
+     <footer class="pt-5">
+        <p>&copy;2025 Todo List Zaidan Apps </p>
+     </footer>
+     <!-- Link to external-->
+      <script src="js/script.js"></script>
+
+    
+</body>
+</html>
